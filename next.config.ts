@@ -42,6 +42,13 @@ const nextConfig: NextConfig = {
       '.mjs': ['.mts', '.mjs'],
     }
 
+    webpackConfig.ignoreWarnings = [
+      ...(webpackConfig.ignoreWarnings || []),
+      {
+        message: /Future import deprecation is not yet active/,
+      },
+    ]
+
     return webpackConfig
   },
   reactStrictMode: true,
