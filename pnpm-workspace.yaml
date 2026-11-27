@@ -11,4 +11,3 @@ onlyBuiltDependencies:
   - sharp
   - esbuild
   - unrs-resolver
-  - workerd
