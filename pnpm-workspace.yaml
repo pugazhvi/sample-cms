@@ -1,5 +1,12 @@
-allowBuilds:
-  esbuild: true
-  sharp: true
-  unrs-resolver: true
-  workerd: true
+minimumReleaseAgeExclude:
+  - baseline-browser-mapping
+  - electron-to-chromium
+  - node-releases
+  - tldts-core
+  - tldts
+
+onlyBuiltDependencies:
+  - esbuild
+  - sharp
+  - unrs-resolver
+  - workerd
